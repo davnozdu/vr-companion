@@ -3,6 +3,10 @@ name: Build APK
 on:
   push:
     branches: [ '**' ]
+    paths-ignore:
+      - '**.md'
+      - '.github/FUNDING.yml'
+      - 'LICENSE*'
   pull_request:
   workflow_dispatch:
 
