@@ -1,5 +1,7 @@
 # VR Companion
 
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?logo=github&logoColor=white)](https://github.com/sponsors/davnozdu)
+
 Приложение-компаньон для VR-очков. Сейчас умеет переключать режим очков —
 гарнитура или монитор — плиткой в шторке. Дальше вырастет до съёмки фото
 и видео с камеры очков и разговора с LLM.
@@ -64,3 +66,13 @@ DisplayPort, следит за очками и держит режим. Прил
 
 Протокол камеры уже разобран и описан в
 [xrprobe/PROTOCOL.md](https://github.com/davnozdu/xrprobe/blob/main/PROTOCOL.md).
+
+## Поддержать проект
+
+Проект делается один, в свободное время и бесплатно. Если он сэкономил вам время —
+можно отблагодарить:
+
+- **GitHub Sponsors**: https://github.com/sponsors/davnozdu — разово или ежемесячно
+- **PayPal**: https://paypal.me/davnozdu
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?logo=github&logoColor=white)](https://github.com/sponsors/davnozdu)
